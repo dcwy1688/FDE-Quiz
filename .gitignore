@@ -1,0 +1,12 @@
+# Trae 编辑器元数据
+.trae/
+
+# 备份文件
+*.bak
+
+# 打包的可执行文件
+*.exe
+
+# 系统文件
+.DS_Store
+Thumbs.db
