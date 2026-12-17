@@ -13,6 +13,18 @@
 
 ---
 
+## 界面预览
+
+### 首页（组卷）
+
+![首页](docs/home.png)
+
+### 刷题页（答题）
+
+![刷题页](docs/quiz.png)
+
+---
+
 ## 功能特性
 
 ### 核心刷题能力
@@ -143,6 +155,9 @@ python -m http.server 8080
 fde-quiz.html    # 核心文件：完整刷题系统（单文件，含题库数据）
 README.md        # 项目说明
 LICENSE          # 开源协议
+docs/
+├── home.png     # 首页截图
+└── quiz.png     # 刷题页截图
 ```
 
 ---
